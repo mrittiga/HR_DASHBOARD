@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HR Outreach Dashboard icon">
+  <rect width="64" height="64" rx="16" fill="#0f172a"/>
+  <path d="M18 22h28v20H18z" fill="#06b6d4"/>
+  <path d="M22 26h20v4H22z" fill="#f8fafc"/>
+  <path d="M22 32h14v4H22z" fill="#e2e8f0"/>
+  <circle cx="46" cy="24" r="6" fill="#a78bfa"/>
+</svg>
